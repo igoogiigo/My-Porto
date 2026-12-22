@@ -7,8 +7,11 @@ export default function Contact() {
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
   const [message, setMessage] = useState('');
+  const [sendToWa, setSendToWa] = useState(true);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitSuccess, setSubmitSuccess] = useState(false);
+  const [submitError, setSubmitError] = useState<string | null>(null);
+  const [lastWaUrl, setLastWaUrl] = useState<string | null>(null);
   const [localInbox, setLocalInbox] = useState<ContactMessage[]>([]);
   const [showIntegrationGuide, setShowIntegrationGuide] = useState(false);
 
@@ -36,32 +39,69 @@ export default function Contact() {
     }
   }, []);
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const buildWaUrl = (senderName: string, senderEmail: string, senderMsg: string) => {
+    const text = `Halo Igo! Gw ${senderName} (${senderEmail}).\n\n${senderMsg}`;
+    return `https://wa.me/6281382876886?text=${encodeURIComponent(text)}`;
+  };
+
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!name || !email || !message) return;
 
     setIsSubmitting(true);
+    setSubmitError(null);
+    setSubmitSuccess(false);
 
-    // Simulate Network lag for Supabase Insert
-    setTimeout(() => {
+    const waLink = buildWaUrl(name, email, message);
+    setLastWaUrl(waLink);
+
+    try {
+      const res = await fetch('https://formsubmit.co/ajax/halo@shibghotul.web.id', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json'
+        },
+        body: JSON.stringify({
+          name,
+          email,
+          message,
+          _subject: `[My-Porto] Pesan Baru dari ${name}`,
+          _replyto: email,
+          _template: 'table'
+        })
+      });
+
+      if (!res.ok) {
+        throw new Error('Gagal mengirim ke server email.');
+      }
+
       const timestamp = new Date().toISOString().replace('T', ' ').substring(0, 16);
       const newMessage: ContactMessage = { name, email, message, date: timestamp };
       const updatedInbox = [newMessage, ...localInbox];
-      
+
       localStorage.setItem('igo_portfolio_inbox', JSON.stringify(updatedInbox));
       setLocalInbox(updatedInbox);
 
-      setIsSubmitting(false);
       setSubmitSuccess(true);
-      
+
+      if (sendToWa) {
+        window.open(waLink, '_blank', 'noopener,noreferrer');
+      }
+
       // Reset inputs
       setName('');
       setEmail('');
       setMessage('');
 
-      // Auto clear success indicator after 4 seconds
-      setTimeout(() => setSubmitSuccess(false), 4000);
-    }, 1200);
+      // Auto clear success indicator after 8 seconds
+      setTimeout(() => setSubmitSuccess(false), 8000);
+    } catch (err) {
+      console.error(err);
+      setSubmitError('Koneksi ke server email lagi terganggu. Lu bisa langsung kirim lewat WhatsApp atau Email di bawah ini.');
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   const clearInbox = () => {
@@ -201,9 +241,23 @@ export default function Contact() {
                 ></textarea>
               </div>
 
+              <div className="pt-1">
+                <label className="inline-flex items-center gap-2.5 cursor-pointer select-none">
+                  <input
+                    type="checkbox"
+                    checked={sendToWa}
+                    onChange={(e) => setSendToWa(e.target.checked)}
+                    className="w-4 h-4 accent-brand-purple rounded border-2 border-slate-900 cursor-pointer"
+                  />
+                  <span className="font-sans text-xs font-bold text-slate-700">
+                    Sekaligus teruskan ke WhatsApp gw biar makin fast response
+                  </span>
+                </label>
+              </div>
+
               <div className="pt-2 flex flex-col sm:flex-row items-center justify-between gap-4">
                 <p className="font-mono text-[11px] text-slate-400 font-medium">
-                  🔒 Data akan langsung diinsert ke simulasi database.
+                  ✉️ Terkirim langsung ke <strong>halo@shibghotul.web.id</strong>
                 </p>
 
                 <button
@@ -216,10 +270,46 @@ export default function Contact() {
                   }`}
                 >
                   <Send className="w-4 h-4" />
-                  <span>{isSubmitting ? 'Mengirim Data...' : 'Kirim Ke Database Inbox'}</span>
+                  <span>
+                    {isSubmitting
+                      ? 'Mengirim Pesan...'
+                      : sendToWa
+                      ? 'Kirim ke Email & WA'
+                      : 'Kirim ke Email'}
+                  </span>
                 </button>
               </div>
             </form>
+
+            {/* Submit Error Message */}
+            <AnimatePresence>
+              {submitError && (
+                <motion.div
+                  initial={{ opacity: 0, y: 10 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  exit={{ opacity: 0, y: 10 }}
+                  className="mt-6 p-4 bg-red-50 border-2 border-red-300 rounded-2xl flex flex-col sm:flex-row sm:items-center justify-between gap-3"
+                >
+                  <div className="flex items-start gap-3">
+                    <AlertCircle className="w-5 h-5 text-red-600 shrink-0 mt-0.5" />
+                    <div>
+                      <h4 className="font-display font-extrabold text-sm text-red-950">Pengiriman Email Gagal</h4>
+                      <p className="font-sans text-xs text-red-800 font-medium">{submitError}</p>
+                    </div>
+                  </div>
+                  {lastWaUrl && (
+                    <a
+                      href={lastWaUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="px-4 py-2 bg-brand-yellow text-slate-950 rounded-xl font-display font-bold text-xs border-2 border-slate-900 shrink-0 text-center hover:bg-white transition-all"
+                    >
+                      Kirim via WA Saja
+                    </a>
+                  )}
+                </motion.div>
+              )}
+            </AnimatePresence>
 
             {/* Submit Success Message */}
             <AnimatePresence>
@@ -228,15 +318,27 @@ export default function Contact() {
                   initial={{ opacity: 0, y: 10 }}
                   animate={{ opacity: 1, y: 0 }}
                   exit={{ opacity: 0, y: 10 }}
-                  className="mt-6 p-4 bg-emerald-50 border-2 border-emerald-500/25 rounded-2xl flex items-center gap-3"
+                  className="mt-6 p-4 bg-emerald-50 border-2 border-emerald-500/25 rounded-2xl flex flex-col sm:flex-row sm:items-center justify-between gap-3"
                 >
-                  <CheckSquare className="w-5 h-5 text-emerald-600 shrink-0" />
-                  <div>
-                    <h4 className="font-display font-extrabold text-sm text-emerald-950">Data Berhasil Diinsert!</h4>
-                    <p className="font-sans text-xs text-emerald-800/90 font-medium">
-                      Pesan lu sukses masuk ke tabel simulasi <code>contacts_inbox</code> di bawah. Cek tabelnya!
-                    </p>
+                  <div className="flex items-center gap-3">
+                    <CheckSquare className="w-5 h-5 text-emerald-600 shrink-0" />
+                    <div>
+                      <h4 className="font-display font-extrabold text-sm text-emerald-950">Pesan Terkirim ke Email!</h4>
+                      <p className="font-sans text-xs text-emerald-800/90 font-medium">
+                        Pesan lu sudah masuk ke inbox <strong>halo@shibghotul.web.id</strong> dan tersimpan di log bawah.
+                      </p>
+                    </div>
                   </div>
+                  {lastWaUrl && (
+                    <a
+                      href={lastWaUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="px-4 py-2 bg-white text-slate-900 rounded-xl font-display font-bold text-xs border-2 border-slate-900 shrink-0 text-center hover:bg-brand-yellow transition-all"
+                    >
+                      Buka WhatsApp
+                    </a>
+                  )}
                 </motion.div>
               )}
             </AnimatePresence>
