@@ -144,13 +144,13 @@ export default function Home() {
       <section className="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-b-2 border-slate-100">
         <div className="text-center max-w-3xl mx-auto mb-16">
           <span className="px-3 py-1 bg-brand-purple/10 text-brand-purple font-mono font-bold text-xs rounded-lg border border-brand-purple/20">
-            Kelebihan Gw
+            Core Strengths
           </span>
           <h2 className="font-display font-black text-3xl sm:text-5xl text-slate-900 mt-3 mb-4">
-            Mengapa IT Support + Web Dev Adalah Kombinasi Maut?
+            Kenapa Production Support + Web Dev Itu Nilai Plus?
           </h2>
           <p className="text-slate-600 font-sans font-medium text-sm sm:text-base leading-relaxed">
-            Banyak developer cuma jago bikin visual tapi buta soal infrastruktur, keamanan, dan pemecahan masalah real-time. Dengan background IT Support logistik, gw bawa standard kerja beda:
+            Banyak developer cuma fokus di visual tapi kurang perhatian ke infrastruktur, security, dan real-time troubleshooting. Dengan background Production Support perbankan (Bank BSN) dan operasional IT, gw bawa standar kerja yang beda:
           </p>
         </div>
 
@@ -160,9 +160,9 @@ export default function Home() {
             <div className="w-12 h-12 rounded-xl bg-brand-purple/10 border-2 border-brand-purple flex items-center justify-center text-brand-purple mb-5">
               <Server className="w-6 h-6" />
             </div>
-            <h3 className="font-display font-extrabold text-lg text-slate-900 mb-2">Infrastruktur & Server Aman</h3>
+            <h3 className="font-display font-extrabold text-lg text-slate-900 mb-2">Production-Grade Reliability</h3>
             <p className="font-sans text-slate-600 text-sm leading-relaxed">
-              Gw biasa handle urusan operasional logistik Sentral Cargo. Gw paham pentingnya kestabilan server, setup backup, integrasi database, dan deployment anti-lelet.
+              Terbiasa jaga stabilitas sistem produksi di sektor perbankan & logistik. Gw paham pentingnya uptime server, backup strategy, database integrity, dan deployment yang cepat serta aman.
             </p>
           </div>
 
@@ -184,7 +184,7 @@ export default function Home() {
             </div>
             <h3 className="font-display font-extrabold text-lg text-slate-900 mb-2">Vibe-Coding at Scale</h3>
             <p className="font-sans text-slate-600 text-sm leading-relaxed">
-              Memanfaatkan AI (Gemini + Claude) untuk mempercepat perakitan program, sehingga pengerjaan proyek freelance bisa 3x lebih cepat tanpa mengorbankan kualitas code-base.
+              Memanfaatkan AI (Gemini + Claude) untuk mempercepat development, sehingga delivery project freelance bisa 3x lebih cepat tanpa mengorbankan kualitas codebase.
             </p>
           </div>
         </div>
@@ -195,10 +195,10 @@ export default function Home() {
         <div className="flex flex-col md:flex-row items-start md:items-end justify-between mb-12 gap-4">
           <div>
             <span className="px-3 py-1 bg-brand-orange/10 text-brand-orange font-mono font-bold text-xs rounded-lg border border-brand-orange/20">
-              Hasil Karya
+              Featured Work
             </span>
             <h2 className="font-display font-black text-3xl sm:text-5xl text-slate-900 mt-3">
-              Project Unggulan Pilihan
+              Selected Projects
             </h2>
           </div>
           
@@ -233,17 +233,17 @@ export default function Home() {
         <div className="relative z-10 text-center max-w-3xl mx-auto flex flex-col items-center">
           <Terminal className="w-12 h-12 text-brand-yellow mb-4 animate-bounce" />
           <h2 className="font-display font-black text-2xl sm:text-4xl mb-4 leading-tight">
-            Bagaimana Gw Merakit Website 3x Lebih Cepat?
+            Gimana Gw Ship Website 3x Lebih Cepat?
           </h2>
           <p className="font-sans text-slate-300 text-sm sm:text-base mb-8 leading-relaxed max-w-2xl">
-            Gw memadukan kecerdasan buatan dari <strong>Google AI Studio</strong> dan keandalan audit keamanan dari <strong>Claude AI</strong> untuk melakukan "vibe-coding". Workflow ini terbukti aman, super efisien, dan menyenangkan!
+            Gw memadukan kecepatan prototyping <strong>Google AI Studio</strong> dengan ketelitian code & security audit <strong>Claude AI</strong> dalam workflow "vibe-coding". Hasilnya tetap aman, clean, dan siap masuk production!
           </p>
           
           <Link
             to="/vibe-coding"
             className="px-6 py-3.5 bg-brand-yellow hover:bg-white text-slate-900 rounded-xl font-display font-bold text-sm border-2 border-slate-950 shadow-[3px_3px_0px_0px_rgba(255,255,255,0.25)] hover:shadow-[3px_3px_0px_0px_rgba(255,255,255,0.4)] hover:-translate-y-0.5 transition-all"
           >
-            Intip Alur Kerja Vibe-Coding Gw ⚡
+            Lihat Vibe-Coding Workflow Gw ⚡
           </Link>
         </div>
       </section>
@@ -264,7 +264,7 @@ export default function Home() {
             className="w-full sm:w-auto px-8 py-4 bg-slate-900 hover:bg-brand-purple text-white rounded-2xl font-display font-bold text-base border-2 border-slate-900 shadow-[4px_4px_0px_0px_#0f172a] hover:-translate-y-0.5 transition-all flex items-center justify-center gap-2 cursor-pointer"
           >
             <MessageSquare className="w-5 h-5 text-brand-yellow" />
-            <span>Chat via WhatsApp ("Fast Response")</span>
+            <span>Chat via WhatsApp (Fast Response)</span>
           </a>
           <Link
             to="/contact"

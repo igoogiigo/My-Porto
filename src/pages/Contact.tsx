@@ -118,13 +118,13 @@ export default function Contact() {
       <div className="text-center max-w-3xl mx-auto mb-16">
         <span className="inline-flex items-center gap-1.5 px-3 py-1 bg-brand-orange/10 text-brand-orange font-mono font-bold text-xs rounded-lg border border-brand-orange/20">
           <MessageSquare className="w-3.5 h-3.5 text-brand-purple" />
-          Hubungi Gw
+          Get in Touch
         </span>
         <h1 className="font-display font-black text-4xl sm:text-6xl text-slate-900 mt-4 mb-6 leading-tight">
           Let's Work <span className="text-gradient-purple-orange font-extrabold">Together</span>!
         </h1>
         <p className="font-sans text-slate-600 text-base sm:text-lg leading-relaxed font-medium">
-          Butuh landing page freelance, sistem internal custom, atau mau rekrut IT Support handal? Pilih cara termudah bagi lu untuk mulai ngobrol:
+          Butuh landing page freelance, custom web app, atau lagi cari Production Support / Web Dev? Pilih cara paling enak buat mulai ngobrol:
         </p>
       </div>
 
@@ -156,7 +156,7 @@ export default function Contact() {
               className="w-full text-center py-4 bg-brand-yellow text-slate-950 rounded-2xl font-display font-bold text-base border-2 border-slate-900 shadow-[4px_4px_0px_0px_#0f172a] hover:bg-white hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-[2px_2px_0px_0px_#0f172a] transition-all flex items-center justify-center gap-2 cursor-pointer"
             >
               <MessageSquare className="w-5 h-5 text-slate-950" />
-              <span>Buka Chat WA ("6281382876886")</span>
+              <span>Chat via WhatsApp (+62 813-8287-6886)</span>
             </a>
           </div>
 
@@ -168,8 +168,8 @@ export default function Contact() {
                   <Mail className="w-5 h-5" />
                 </div>
                 <div>
-                  <span className="font-mono text-[10px] text-brand-orange font-bold uppercase tracking-wider block">Official Email</span>
-                  <h3 className="font-display font-black text-lg text-slate-900">Email Resmi</h3>
+                  <span className="font-mono text-[10px] text-brand-orange font-bold uppercase tracking-wider block">Direct Inbox</span>
+                  <h3 className="font-display font-black text-lg text-slate-900">Official Email</h3>
                 </div>
               </div>
               <p className="font-sans text-slate-600 text-sm leading-relaxed mb-6 font-medium">
@@ -192,7 +192,7 @@ export default function Contact() {
         <div className="lg:col-span-7">
           <div className="bg-white border-2 border-slate-900 rounded-3xl p-6 sm:p-8 shadow-[4px_4px_0px_0px_#0f172a]">
             <h2 className="font-display font-black text-xl sm:text-2xl text-slate-900 mb-6 flex items-center gap-2">
-              <span className="text-xl">✉️</span> Kirim Pesan Terenkripsi
+              <span className="text-xl">✉️</span> Send a Message
             </h2>
 
             <form onSubmit={handleSubmit} className="space-y-5">
@@ -354,10 +354,10 @@ export default function Contact() {
         >
           <span className="flex items-center gap-2">
             <Code2 className="w-5 h-5 text-brand-purple" />
-            Code-Snippet: Bagaimana Igo Menghubungkan Form Ini Ke Supabase Riil?
+            Code Snippet: Supabase Integration Example
           </span>
           <span className="px-3 py-1 bg-slate-100 text-xs font-mono rounded border text-slate-600 font-bold">
-            {showIntegrationGuide ? 'Sembunyikan' : 'Lihat Code'}
+            {showIntegrationGuide ? 'Hide Code' : 'View Code'}
           </span>
         </button>
 
@@ -427,9 +427,9 @@ export async function sendContactMessage(name: string, email: string, message: s
               <Table className="w-5 h-5" />
             </div>
             <div>
-              <h3 className="font-display font-black text-base sm:text-lg">Simulasi Real-Time Database Table</h3>
+              <h3 className="font-display font-black text-base sm:text-lg">Local Inbox Preview (Demo)</h3>
               <p className="font-sans text-xs text-slate-400 font-medium">
-                Tabel: <code>contacts_inbox</code> (Tersimpan di local storage browser lu)
+                Table: <code>contacts_inbox</code> (Tersimpan di localStorage browser lu)
               </p>
             </div>
           </div>
@@ -471,9 +471,9 @@ export async function sendContactMessage(name: string, email: string, message: s
               <thead>
                 <tr className="border-b border-slate-800 text-slate-400 text-xs font-mono uppercase">
                   <th className="py-3 px-4">Timestamp</th>
-                  <th className="py-3 px-4">Nama Pengirim</th>
+                  <th className="py-3 px-4">Sender</th>
                   <th className="py-3 px-4">Email</th>
-                  <th className="py-3 px-4">Isi Pesan (Message Body)</th>
+                  <th className="py-3 px-4">Message</th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-slate-800/50">

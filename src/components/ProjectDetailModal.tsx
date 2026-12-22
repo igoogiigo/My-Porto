@@ -77,18 +77,18 @@ export default function ProjectDetailModal({ project, onClose }: ProjectDetailMo
                 {deployment.type === 'production' && (
                   <span className="inline-flex items-center gap-1.5 px-3 py-1 text-xs font-display font-black rounded-lg border-2 border-slate-900 bg-emerald-400 text-slate-950 shadow-[2px_2px_0px_0px_#0f172a]">
                     <span className="w-2 h-2 rounded-full bg-emerald-900 animate-pulse"></span>
-                    Live Production (.com)
+                    Live Production
                   </span>
                 )}
                 {deployment.type === 'demo' && (
                   <span className="inline-flex items-center gap-1.5 px-3 py-1 text-xs font-display font-bold rounded-lg border-2 border-slate-900 bg-amber-200 text-slate-900 shadow-[2px_2px_0px_0px_#0f172a]">
                     <span className="w-1.5 h-1.5 rounded-full bg-amber-700"></span>
-                    Demo Showcase (vercel.app)
+                    Live Demo (vercel.app)
                   </span>
                 )}
                 {deployment.type === 'internal' && (
                   <span className="inline-flex items-center gap-1 px-3 py-1 text-xs font-display font-bold rounded-lg border-2 border-slate-900 bg-slate-100 text-slate-700 shadow-[2px_2px_0px_0px_#0f172a]">
-                    Internal Corporate System
+                    Internal System
                   </span>
                 )}
               </div>
@@ -119,8 +119,8 @@ export default function ProjectDetailModal({ project, onClose }: ProjectDetailMo
                     <ExternalLink className="w-4 h-4" />
                     <span>
                       {deployment.type === 'production'
-                        ? 'Buka Website Asli (.com)'
-                        : 'Buka Live Demo (vercel.app)'}
+                        ? 'Visit Live Site'
+                        : 'Open Live Demo'}
                     </span>
                   </a>
                 )}
@@ -143,7 +143,7 @@ export default function ProjectDetailModal({ project, onClose }: ProjectDetailMo
               <div className="absolute top-0 right-0 w-24 h-24 bg-red-100 rounded-full filter blur-xl opacity-40"></div>
               <h3 className="font-display font-extrabold text-lg text-red-950 mb-3 flex items-center gap-2">
                 <AlertCircle className="w-5 h-5 text-red-600 shrink-0" />
-                Problem / Kendala Riil
+                The Problem
               </h3>
               <p className="font-sans text-sm text-red-900/90 leading-relaxed font-medium">
                 {project.problem}
@@ -155,7 +155,7 @@ export default function ProjectDetailModal({ project, onClose }: ProjectDetailMo
               <div className="absolute top-0 right-0 w-24 h-24 bg-emerald-100 rounded-full filter blur-xl opacity-40"></div>
               <h3 className="font-display font-extrabold text-lg text-emerald-950 mb-3 flex items-center gap-2">
                 <Sparkles className="w-5 h-5 text-emerald-600 shrink-0" />
-                Solusi & Strategi Dev
+                Solution & Approach
               </h3>
               <p className="font-sans text-sm text-emerald-900/90 leading-relaxed font-medium">
                 {project.solution}
@@ -167,7 +167,7 @@ export default function ProjectDetailModal({ project, onClose }: ProjectDetailMo
           <div className="p-5 sm:p-6 rounded-2xl border-2 border-slate-900 bg-white mb-8 shadow-[4px_4px_0px_0px_#0f172a]">
             <h3 className="font-display font-extrabold text-lg text-slate-900 mb-4 flex items-center gap-2">
               <CheckCircle className="w-5 h-5 text-brand-purple" />
-              Fitur Utama yang Dibangun
+              Key Features
             </h3>
             <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
               {project.features.map((feature, idx) => (

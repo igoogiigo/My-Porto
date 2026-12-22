@@ -85,10 +85,10 @@ export default function VibeCoding() {
       <div className="text-center max-w-3xl mx-auto mb-20">
         <span className="inline-flex items-center gap-1.5 px-3 py-1 bg-brand-purple/10 text-brand-purple font-mono font-bold text-xs rounded-lg border border-brand-purple/20">
           <Sparkles className="w-3.5 h-3.5 text-brand-orange animate-spin" />
-          Workflow Rahasia Igo
+          Development Workflow
         </span>
         <h1 className="font-display font-black text-4xl sm:text-6xl text-slate-900 mt-4 mb-6 leading-tight">
-          Seni <span className="text-gradient-purple-orange font-extrabold">Vibe-Coding</span>
+          The Art of <span className="text-gradient-purple-orange font-extrabold">Vibe-Coding</span>
         </h1>
         <p className="font-sans text-slate-600 text-base sm:text-lg leading-relaxed font-medium">
           "Vibe-coding" bukanlah asal generate kode lalu lepas tangan. Ini adalah seni menyatukan kecepatan AI dengan ketajaman audit manusia untuk merakit produk digital yang kencang, aman, dan tepat guna.
@@ -145,7 +145,7 @@ export default function VibeCoding() {
 
                     {/* Tools used badge */}
                     <div className="pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-mono">
-                      <span className="text-slate-400 font-bold">UTILITY:</span>
+                      <span className="text-slate-400 font-bold">TOOLS:</span>
                       <span className="px-2.5 py-1 bg-slate-100 text-slate-800 rounded-lg border border-slate-200 font-extrabold">
                         {step.tech}
                       </span>
@@ -210,7 +210,7 @@ export default function VibeCoding() {
           {/* Progress Bar indicator */}
           <div className="w-full sm:max-w-xs flex flex-col gap-1.5">
             <div className="flex justify-between text-xs font-mono font-bold text-slate-500">
-              <span>PROGRES BUILD:</span>
+              <span>BUILD PROGRESS:</span>
               <span>{progress}%</span>
             </div>
             <div className="w-full bg-slate-200 h-3 rounded-full overflow-hidden border border-slate-300 p-0.5">

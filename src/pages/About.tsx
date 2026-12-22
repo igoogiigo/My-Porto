@@ -41,10 +41,10 @@ export default function About() {
       <div className="text-center max-w-3xl mx-auto mb-16">
         <span className="inline-flex items-center gap-1.5 px-3 py-1 bg-brand-purple/10 text-brand-purple font-mono font-bold text-xs rounded-lg border border-brand-purple/20">
           <GraduationCap className="w-3.5 h-3.5 text-brand-orange" />
-          Mengenal Lebih Dekat
+          Get to Know Me
         </span>
         <h1 className="font-display font-black text-4xl sm:text-6xl text-slate-900 mt-4 mb-6 leading-tight">
-          Tentang <span className="text-gradient-purple-orange font-extrabold">Igo</span>
+          About <span className="text-gradient-purple-orange font-extrabold">Igo</span>
         </h1>
         <p className="font-sans text-slate-600 text-base sm:text-lg leading-relaxed font-medium">
           Dunia IT adalah kombinasi hobi dan panggilan profesional gw. Di bawah ini adalah riwayat belajar, karir, dan daftar skill teknis yang gw kuasai.
@@ -69,7 +69,7 @@ export default function About() {
               Muhammad Shibghotul 'Adalah
             </h2>
             <p className="text-center font-mono text-xs font-bold text-brand-orange mb-6">
-              Production Support @ Bank BSN (Verita) & Freelance Dev
+              Production Support @ Bank BSN & Freelance Web Dev
             </p>
 
             <p className="font-sans text-slate-600 text-sm leading-relaxed mb-6 text-center lg:text-left font-medium">
@@ -82,7 +82,7 @@ export default function About() {
                   <GraduationCap className="w-5 h-5" />
                 </div>
                 <div>
-                  <span className="block font-display font-extrabold text-xs text-slate-400">Pendidikan</span>
+                  <span className="block font-display font-extrabold text-xs text-slate-400">Education</span>
                   <span className="font-sans text-xs font-bold text-slate-800">D3 Sistem Informasi Telkom University</span>
                 </div>
               </div>
@@ -92,7 +92,7 @@ export default function About() {
                   <Briefcase className="w-5 h-5" />
                 </div>
                 <div>
-                  <span className="block font-display font-extrabold text-xs text-slate-400">Pengalaman</span>
+                  <span className="block font-display font-extrabold text-xs text-slate-400">Experience</span>
                   <span className="font-sans text-xs font-bold text-slate-800">App Support Telkom, IT Support Sentral Cargo, Prod Support Bank BSN</span>
                 </div>
               </div>
@@ -102,7 +102,7 @@ export default function About() {
                   <Heart className="w-5 h-5" />
                 </div>
                 <div>
-                  <span className="block font-display font-extrabold text-xs text-slate-400">Karakter Kerja</span>
+                  <span className="block font-display font-extrabold text-xs text-slate-400">Work Style</span>
                   <span className="font-sans text-xs font-bold text-slate-800">Santai tapi niat, solusi operasional riil</span>
                 </div>
               </div>
@@ -112,7 +112,7 @@ export default function About() {
                   <Mail className="w-5 h-5" />
                 </div>
                 <div>
-                  <span className="block font-display font-extrabold text-xs text-slate-400">Email Resmi</span>
+                  <span className="block font-display font-extrabold text-xs text-slate-400">Official Email</span>
                   <a
                     href="mailto:halo@shibghotul.web.id"
                     className="font-sans text-xs font-bold text-slate-800 hover:text-brand-purple transition-colors"
@@ -142,7 +142,7 @@ export default function About() {
           {/* My Story Section */}
           <div className="bg-white border-2 border-slate-900 rounded-3xl p-6 sm:p-8 shadow-[4px_4px_0px_0px_#0f172a]">
             <h2 className="font-display font-black text-2xl text-slate-900 mb-4 flex items-center gap-2">
-              <span className="text-2xl">📖</span> Cerita Singkat Gw
+              <span className="text-2xl">📖</span> Background & Story
             </h2>
             <div className="font-sans text-slate-600 text-sm sm:text-base leading-relaxed space-y-4 font-medium">
               <p>
@@ -158,7 +158,7 @@ export default function About() {
                 Terhitung mulai <strong>3 Agustus 2026</strong>, gw melangkah ke tantangan baru sebagai <strong>Production Support Services (Middle Level) under Outsource PT Verita Informatika dengan penempatan di Bank BSN</strong>. Di sini, fokus gw adalah menjaga reliabilitas dan memantau insiden sistem produksi aplikasi perbankan secara real-time.
               </p>
               <p>
-                Di waktu malam, gw menyalurkan hasrat coding gw sebagai <strong>Freelance Web Developer</strong> untuk klien-klien bisnis yang membutuhkan landing page estetik berkinerja tinggi, dasbor admin terintegrasi, atau web aplikasi kustom.
+                Di waktu malam, gw menyalurkan hasrat coding gw sebagai <strong>Freelance Web Developer</strong> untuk klien-klien bisnis yang membutuhkan landing page estetik berkinerja tinggi, admin dashboard terintegrasi, atau custom web app.
               </p>
             </div>
           </div>
@@ -167,7 +167,7 @@ export default function About() {
           <div className="bg-white border-2 border-slate-900 rounded-3xl p-6 sm:p-8 shadow-[4px_4px_0px_0px_#0f172a]">
             <h2 className="font-display font-black text-2xl text-slate-900 mb-6 flex items-center gap-2">
               <Briefcase className="w-6 h-6 text-brand-purple" />
-              Perjalanan Karir Teknis
+              Work Experience
             </h2>
             
             <div className="space-y-8 relative before:absolute before:left-3.5 before:top-4 before:bottom-4 before:w-0.5 before:bg-slate-200">
@@ -197,7 +197,7 @@ export default function About() {
           <div className="bg-white border-2 border-slate-900 rounded-3xl p-6 sm:p-8 shadow-[4px_4px_0px_0px_#0f172a]">
             <h2 className="font-display font-black text-2xl text-slate-900 mb-6 flex items-center gap-2">
               <Cpu className="w-6 h-6 text-brand-orange animate-spin" />
-              Daftar Senjata & Keahlian Teknis
+              Tech Stack & Core Skills
             </h2>
 
             <div className="space-y-6">
@@ -218,7 +218,7 @@ export default function About() {
               {/* Backend Skills */}
               <div>
                 <h3 className="font-display font-extrabold text-sm text-slate-800 uppercase tracking-wider mb-2.5 flex items-center gap-1.5">
-                  <span className="text-brand-teal">⚡</span> Database & Cloud Service
+                  <span className="text-brand-teal">⚡</span> Backend, Database & Cloud
                 </h3>
                 <div className="flex flex-wrap gap-2">
                   {skills.backend.map((s, i) => (
@@ -232,7 +232,7 @@ export default function About() {
               {/* IT Ops Skills */}
               <div>
                 <h3 className="font-display font-extrabold text-sm text-slate-800 uppercase tracking-wider mb-2.5 flex items-center gap-1.5">
-                  <span className="text-brand-orange">⚡</span> IT Support & Operasional
+                  <span className="text-brand-orange">⚡</span> IT Operations & Production Support
                 </h3>
                 <div className="flex flex-wrap gap-2">
                   {skills.itOps.map((s, i) => (

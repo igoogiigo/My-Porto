@@ -10,8 +10,8 @@ export default function Navbar() {
     { name: 'Home', path: '/' },
     { name: 'Vibe-Coding ⚡', path: '/vibe-coding' },
     { name: 'Projects', path: '/projects' },
-    { name: 'Tentang Igo', path: '/about' },
-    { name: 'Hubungi Gw', path: '/contact' },
+    { name: 'About', path: '/about' },
+    { name: 'Contact', path: '/contact' },
   ];
 
   return (

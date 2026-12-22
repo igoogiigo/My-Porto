@@ -65,7 +65,7 @@ export default function Footer() {
 
           {/* Quick Links */}
           <div>
-            <h3 className="font-display font-bold text-base text-brand-yellow mb-4">Navigasi</h3>
+            <h3 className="font-display font-bold text-base text-brand-yellow mb-4">Navigation</h3>
             <ul className="space-y-2 text-sm font-semibold text-slate-400">
               <li>
                 <Link to="/" className="hover:text-white transition-colors">Home</Link>
@@ -74,13 +74,13 @@ export default function Footer() {
                 <Link to="/vibe-coding" className="hover:text-white transition-colors">Vibe-Coding Workflow ⚡</Link>
               </li>
               <li>
-                <Link to="/projects" className="hover:text-white transition-colors">Portofolio Project</Link>
+                <Link to="/projects" className="hover:text-white transition-colors">Projects</Link>
               </li>
               <li>
-                <Link to="/about" className="hover:text-white transition-colors">Tentang Igo</Link>
+                <Link to="/about" className="hover:text-white transition-colors">About</Link>
               </li>
               <li>
-                <Link to="/contact" className="hover:text-white transition-colors">Hubungi / Chat Gw</Link>
+                <Link to="/contact" className="hover:text-white transition-colors">Contact</Link>
               </li>
             </ul>
           </div>

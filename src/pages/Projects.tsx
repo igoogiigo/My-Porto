@@ -15,11 +15,11 @@ export default function Projects() {
 
   // Filter Categories list
   const filterCategories: { label: string; value: FilterType }[] = [
-    { label: 'Semua Project 🗂️', value: 'All' },
-    { label: 'Live .com (Projek Asli) 🟢', value: 'Production' },
-    { label: 'Demo vercel.app ⚡', value: 'Demo' },
+    { label: 'All Projects 🗂️', value: 'All' },
+    { label: 'Live Production 🟢', value: 'Production' },
+    { label: 'Live Demo ⚡', value: 'Demo' },
     { label: 'Client Project 🤝', value: 'Client Project' },
-    { label: 'Internal Perusahaan 🏢', value: 'Internal Perusahaan' },
+    { label: 'Internal System 🏢', value: 'Internal Perusahaan' },
     { label: 'Personal Project 🚀', value: 'Personal Project' },
   ];
 
@@ -50,13 +50,13 @@ export default function Projects() {
       <div className="text-center max-w-3xl mx-auto mb-16">
         <span className="inline-flex items-center gap-1.5 px-3 py-1 bg-brand-orange/10 text-brand-orange font-mono font-bold text-xs rounded-lg border border-brand-orange/20">
           <Code2 className="w-3.5 h-3.5 text-brand-purple" />
-          Showcase Portofolio
+          Portfolio Showcase
         </span>
         <h1 className="font-display font-black text-4xl sm:text-6xl text-slate-900 mt-4 mb-6 leading-tight">
-          Koleksi <span className="text-gradient-purple-orange font-extrabold">Project Pilihan</span>
+          Selected <span className="text-gradient-purple-orange font-extrabold">Projects</span>
         </h1>
         <p className="font-sans text-slate-600 text-base sm:text-lg leading-relaxed font-medium">
-          Dari dashboard operasional logistik berskala korporat, hingga sistem scanner cerdas berbasis kecerdasan buatan (AI) untuk klien freelance dan riset pribadi.
+          Dari dashboard operasional logistik berskala korporat, portal ekspor klien, hingga aplikasi web berbasis AI untuk kebutuhan freelance dan riset pribadi.
         </p>
       </div>
 
@@ -67,7 +67,7 @@ export default function Projects() {
         <div className="flex flex-col md:flex-row items-stretch md:items-center justify-between gap-4">
           <div className="flex items-center gap-2">
             <SlidersHorizontal className="w-5 h-5 text-brand-purple shrink-0" />
-            <span className="font-display font-extrabold text-base text-slate-800">Filter & Cari Sistem</span>
+            <span className="font-display font-extrabold text-base text-slate-800">Filter & Search Projects</span>
           </div>
           
           {/* Search bar inputs */}
@@ -106,20 +106,20 @@ export default function Projects() {
         <div className="flex items-center gap-2">
           <ShieldCheck className="w-5 h-5 text-brand-purple shrink-0" />
           <span className="font-display font-extrabold text-sm text-slate-900">
-            Status Deployment Sistem:
+            Deployment Status:
           </span>
         </div>
         <div className="flex flex-wrap items-center gap-2 text-xs">
           <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border-2 border-slate-900 bg-emerald-400 text-slate-950 font-display font-black shadow-[2px_2px_0px_0px_#0f172a]">
             <span className="w-2 h-2 rounded-full bg-emerald-900 animate-pulse"></span>
-            Live .com = Project Asli Klien (Shipped to Production)
+            Live Production = Shipped Client / Custom Domain
           </span>
           <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border-2 border-slate-900 bg-amber-200 text-slate-900 font-display font-bold shadow-[2px_2px_0px_0px_#0f172a]">
             <span className="w-1.5 h-1.5 rounded-full bg-amber-700"></span>
-            vercel.app = Interactive Demo / Showcase Prototype
+            Live Demo = Interactive Prototype (vercel.app)
           </span>
           <span className="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg border-2 border-slate-900 bg-slate-100 text-slate-700 font-display font-bold shadow-[2px_2px_0px_0px_#0f172a]">
-            Internal Corp = Sistem Internal Logistik
+            Internal System = Private Corporate App
           </span>
         </div>
       </div>

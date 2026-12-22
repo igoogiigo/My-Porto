@@ -242,7 +242,7 @@ export const VIBE_STEPS_DATA: VibeStep[] = [
     step: 1,
     title: 'Ideation & Requirements Gathering',
     subtitle: 'Ngobrol Santai & Gali Kebutuhan',
-    description: 'Kita petakan dulu apa masalah utama bisnismu dan solusi apa yang paling efektif. Tanpa ribet bahasa corporate yang kaku, kita bicara fungsionalitas riil yang kamu butuhkan untuk mempermudah operasional atau jualan.',
+    description: 'Kita petakan dulu masalah utama bisnis lu dan solusi paling efektifnya. Tanpa bahasa corporate yang kaku, kita fokus ke fitur riil yang lu butuhin buat mempermudah operasional atau jualan.',
     emoji: '💬',
     tech: 'Mindmap & Kopi Susu',
     colorClass: 'from-amber-400 to-orange-500'
@@ -251,7 +251,7 @@ export const VIBE_STEPS_DATA: VibeStep[] = [
     step: 2,
     title: 'Base Code Generation with Google AI Studio',
     subtitle: 'Vibe-Coding at Speed',
-    description: 'Menggunakan Google AI Studio dengan model Gemini terbaru untuk mempercepat pembuatan pondasi kode web (boilerplate, routing, layout). Ini memotong waktu setup awal hingga 80%, memberikan fleksibilitas tinggi.',
+    description: 'Menggunakan Google AI Studio (Gemini) untuk mempercepat pembuatan boilerplate awal (routing, layout, komponen dasar). Ini memangkas waktu setup awal hingga 80% dengan fleksibilitas tinggi.',
     emoji: '⚡',
     tech: 'Google AI Studio (Gemini)',
     colorClass: 'from-blue-500 to-indigo-600'
@@ -260,7 +260,7 @@ export const VIBE_STEPS_DATA: VibeStep[] = [
     step: 3,
     title: 'Audit & Precision Debugging with Claude AI',
     subtitle: 'Surgical Refinement & Security Review',
-    description: 'Pondasi kode yang dibuat AI di-audit baris demi baris menggunakan Claude AI. Di sini saya menulis custom logic, merapikan types, meninjau performa, dan memastikan tidak ada kerentanan keamanan sebelum lanjut ke database.',
+    description: 'Kode yang di-generate AI gw audit baris demi baris bareng Claude AI. Di sini gw tulis custom logic, merapikan TypeScript types, cek performa, dan pastiin gak ada celah security sebelum masuk ke database.',
     emoji: '🔍',
     tech: 'Anthropic Claude AI',
     colorClass: 'from-purple-500 to-pink-500'
@@ -278,7 +278,7 @@ export const VIBE_STEPS_DATA: VibeStep[] = [
     step: 5,
     title: 'Production Deployment to Vercel / Cloud Run',
     subtitle: 'Instant Speed & Auto CI/CD',
-    description: 'Aplikasi siap tayang di-deploy ke Vercel atau Cloud Run dengan integrasi Git otomatis. Setiap perubahan kode akan teruji otomatis dan website kamu langsung online dengan kecepatan loading super kencang di seluruh dunia.',
+    description: 'Aplikasi siap tayang di-deploy ke Vercel atau Cloud Run dengan CI/CD Git otomatis. Setiap update kode ter-build rapi dan website lu langsung live dengan loading super kencang.',
     emoji: '🚀',
     tech: 'Vercel / Cloud Run',
     colorClass: 'from-cyan-500 to-blue-600'
