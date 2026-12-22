@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+  <title id="title">iGO.dev — Small-size Favicon Symbol</title>
+  <!-- Simplified high-contrast Standing Spark i for 16-32px tabs -->
+  <g id="symbol">
+    <path fill="#FACC15" d="M 128 22 Q 141 53 172 66 Q 141 79 128 110 Q 115 79 84 66 Q 115 53 128 22 Z"/>
+    <path fill="#FFFFFF" d="M 120 124 H 160 V 210 L 136 234 H 96 V 148 Z"/>
+  </g>
+</svg>

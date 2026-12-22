@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Terminal, Github, Linkedin, MessageSquare, Flame, Mail } from 'lucide-react';
+import { Github, Linkedin, MessageSquare, Flame, Mail } from 'lucide-react';
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -11,11 +11,13 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
           {/* Brand Col */}
           <div className="md:col-span-2">
-            <Link to="/" className="flex items-center gap-2 mb-4 group">
-              <div className="w-10 h-10 rounded-xl bg-brand-purple flex items-center justify-center border-2 border-white shadow-[2px_2px_0px_0px_rgba(255,255,255,0.8)] group-hover:translate-x-[2px] group-hover:translate-y-[2px] group-hover:shadow-[0px_0px_0px_0px_rgba(255,255,255,0.8)] transition-all">
-                <Terminal className="w-5 h-5 text-white" />
+            <Link to="/" className="flex items-center gap-2.5 mb-4 group w-max">
+              <div className="w-10 h-10 rounded-xl bg-brand-purple overflow-hidden flex items-center justify-center border-2 border-white shadow-[2px_2px_0px_0px_rgba(255,255,255,0.8)] group-hover:translate-x-[2px] group-hover:translate-y-[2px] group-hover:shadow-[0px_0px_0px_0px_rgba(255,255,255,0.8)] transition-all">
+                <img src="/brand/igo-square-brand.svg" alt="iGO.dev logo" className="w-full h-full object-cover" />
               </div>
-              <span className="font-display font-extrabold text-xl text-white tracking-tight">igo.dev</span>
+              <span className="font-display font-extrabold text-xl text-white tracking-tight">
+                iGO<span className="text-brand-yellow">.dev</span>
+              </span>
             </Link>
             
             <p className="text-slate-400 text-sm max-w-md leading-relaxed mb-6 font-medium">

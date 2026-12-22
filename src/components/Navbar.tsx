@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { NavLink, Link } from 'react-router-dom';
-import { Menu, X, Code2, Terminal, MessageSquare } from 'lucide-react';
+import { Menu, X, Code2, MessageSquare } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
 
 export default function Navbar() {
@@ -20,12 +20,14 @@ export default function Navbar() {
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
           <div className="flex-shrink-0">
-            <Link to="/" className="flex items-center gap-2 group">
-              <div className="w-10 h-10 rounded-xl bg-brand-purple flex items-center justify-center border-2 border-slate-900 shadow-[2px_2px_0px_0px_#0f172a] group-hover:translate-x-[2px] group-hover:translate-y-[2px] group-hover:shadow-[0px_0px_0px_0px_#0f172a] transition-all">
-                <Terminal className="w-5 h-5 text-white" />
+            <Link to="/" className="flex items-center gap-2.5 group">
+              <div className="w-10 h-10 rounded-xl bg-brand-purple overflow-hidden flex items-center justify-center border-2 border-slate-900 shadow-[2px_2px_0px_0px_#0f172a] group-hover:translate-x-[2px] group-hover:translate-y-[2px] group-hover:shadow-[0px_0px_0px_0px_#0f172a] transition-all">
+                <img src="/brand/igo-square-brand.svg" alt="iGO.dev logo" className="w-full h-full object-cover" />
               </div>
               <div className="flex flex-col">
-                <span className="font-display font-bold text-lg text-slate-900 leading-tight">igo.dev</span>
+                <span className="font-display font-bold text-lg text-slate-900 leading-tight">
+                  iGO<span className="text-brand-purple">.dev</span>
+                </span>
                 <span className="font-mono text-[10px] text-brand-orange font-semibold">vibe-coding enthusiast</span>
               </div>
             </Link>

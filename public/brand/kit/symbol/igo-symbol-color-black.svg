@@ -1,0 +1,14 @@
+<svg fill="#000000" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title"><title>iGO.dev Logo</title>
+  <title id="title">iGO Bridge — Brand Symbol</title>
+  <g id="symbol" transform="translate(3, 5)">
+    <!-- 4-point AI/vibe-coding spark tittle in Brand Purple -->
+    <path fill="#000000" d="M 26 60 Q 32 74 46 80 Q 32 86 26 100 Q 20 86 6 80 Q 20 74 26 60 Z"/>
+    <!-- Interlocked i + G + O in Brand Dark Slate -->
+    <g fill="#000000">
+      <rect x="14" y="108" width="24" height="78"/>
+      <path d="M 131.9 104.1 A 48 48 0 1 0 145.6 132 H 98 V 154 H 124.2 A 24 24 0 1 1 115.0 121.0 Z"/>
+      <rect x="120" y="132" width="44" height="22"/>
+      <path fill-rule="evenodd" d="M 196 90 A 48 48 0 1 1 195.9 90 Z M 196 114 A 24 24 0 1 0 196.1 114 Z"/>
+    </g>
+  </g>
+</svg>

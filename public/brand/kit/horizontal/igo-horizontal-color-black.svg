@@ -1,0 +1,24 @@
+<svg fill="#000000" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 200" width="560" height="200" role="img" aria-labelledby="title"><title>iGO.dev Horizontal Logo</title>
+  <title id="title">iGO.dev — Horizontal Lockup</title>
+  <!-- Symbol: iGO Bridge (left) -->
+  <g id="symbol" transform="translate(20, -24)">
+    <path fill="#000000" d="M 26 60 Q 32 74 46 80 Q 32 86 26 100 Q 20 86 6 80 Q 20 74 26 60 Z"/>
+    <g fill="#000000">
+      <rect x="14" y="108" width="24" height="78"/>
+      <path d="M 131.9 104.1 A 48 48 0 1 0 145.6 132 H 98 V 154 H 124.2 A 24 24 0 1 1 115.0 121.0 Z"/>
+      <rect x="120" y="132" width="44" height="22"/>
+      <path fill-rule="evenodd" d="M 196 90 A 48 48 0 1 1 195.9 90 Z M 196 114 A 24 24 0 1 0 196.1 114 Z"/>
+    </g>
+  </g>
+  <!-- Outlined geometric wordmark: .dev in Brand Purple -->
+  <g id="wordmark" fill="#000000" transform="translate(278, -24)">
+    <!-- Period dot -->
+    <circle cx="14" cy="174" r="12"/>
+    <!-- Letter d (baseline 186, x-height 112..186, ascender 66..186, stroke 18) -->
+    <path fill-rule="evenodd" d="M 110 66 H 92 V 117 A 37 37 0 1 0 92 181 V 186 H 110 Z M 73 129 A 20 20 0 1 1 72.9 129 Z"/>
+    <!-- Letter e (cx=162, cy=149, R=37, r=19, crossbar at y=140..156) -->
+    <path fill-rule="evenodd" d="M 199 149 A 37 37 0 1 0 189 175 L 176 164 A 19 19 0 0 1 143.8 156 H 198.4 A 37 37 0 0 0 199 149 Z M 144.2 141 A 19 19 0 0 1 179.8 141 Z"/>
+    <!-- Letter v (x=206..266, y=114..186, stroke 18) -->
+    <path d="M 204 114 H 224 L 238 162 L 252 114 H 272 L 247 186 H 229 Z"/>
+  </g>
+</svg>
